@@ -11,28 +11,19 @@
 <meta property="og:title" content="Jay Dudson | Founder of AI4B | Agentic AI on Grok Bot">
 <meta property="og:description" content="Founder of AI4B. Pragmatic problem solver building ready-made agentic AI teams on Grok Bot, with close to two decades in risk, data and enterprise technology.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://jaydudson.github.io/profile.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://jaydudson.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2309090b'/%3E%3Ctext x='32' y='42' font-family='Inter,Arial,sans-serif' font-size='28' font-weight='600' text-anchor='middle' fill='%23fafafa'%3EJD%3C/text%3E%3C/svg%3E">
 
 <script>document.documentElement.classList.add('dark')</script>
+<noscript><style>.reveal,.hero-enter{opacity:1!important;transform:none!important}</style></noscript>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="tailwind.css">
 
-<script>
-tailwind.config = {
-darkMode:'class',
-theme:{
-extend:{
-fontFamily:{
-sans:['Inter','sans-serif']
-}
-}
-}
-}
-</script>
-
-<script src="https://unpkg.com/lucide@latest"></script>
 
 <style>
 
@@ -252,14 +243,16 @@ transform:scaleX(1);
 /* ---------- Profile Image ---------- */
 
 .profile-wrapper{
-width:260px;
-height:260px;
+width:clamp(220px,32vw,360px);
+height:auto;
+aspect-ratio:1;
 perspective:900px;
 }
 
 .profile-img{
-width:260px;
-height:260px;
+width:clamp(220px,32vw,360px);
+height:auto;
+aspect-ratio:1;
 border-radius:50%;
 object-fit:cover;
 border:1px solid #27272a;
@@ -404,7 +397,38 @@ transform:translateY(0);
 
 @media(max-width:767px){
 .hero-glow,.hero-glow-2{display:none;}
-.profile-wrapper,.profile-img{width:180px;height:180px;}
+.profile-wrapper,.profile-img{width:220px;}
+}
+
+
+/* ---------- Refinements (design review 2026-12-06) ---------- */
+
+.contact-btn.primary{background:#fafafa;color:#09090b;border-color:#fafafa}
+.contact-btn.primary:hover{background:#e4e4e7;color:#09090b;border-color:#e4e4e7}
+.hero-btns .contact-btn{font-size:1.05rem;padding:.9rem 1.5rem;border-color:#3f3f46;border-radius:2px}
+.hero-btns .contact-btn svg{width:24px;height:24px}
+.hero-btns .contact-btn.icon-btn{width:60px;height:60px;padding:0}
+
+.bento{background:#0b0b0e}
+.bento:hover{transform:translateY(-3px) scale(1.01)}
+
+.exp-num{color:#71717a;font-size:.7rem}
+.exp-entry p{max-width:68ch}
+
+#ai4b{border:1px solid #27272a;border-radius:4px;padding-inline:clamp(1rem,4vw,3rem);background:linear-gradient(180deg,rgba(255,255,255,.025),transparent)}
+#ai4b>p{max-width:68ch}
+
+@media(max-width:767px){
+#skills-grid{grid-template-columns:1fr 1fr}
+#skills-grid .bento{padding:1rem}
+#skills-grid .bento h3{font-size:.95rem}
+#skills-grid .bento p{font-size:.78rem;line-height:1.4}
+}
+
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.reveal{opacity:1!important;transform:none!important;transition:none}
+.bento,.bento:hover,.testimonial-card:hover,.profile-img{transform:none!important;opacity:1!important}
 }
 
 </style>
@@ -416,7 +440,7 @@ transform:translateY(0);
 "name":"Jay Dudson",
 "jobTitle":"Founder, AI4B | AI Systems Designer",
 "worksFor":{"@type":"Organization","name":"AI4B Pty Ltd","url":"https://ai4b.com.au"},
-"url":"https://jaydudson.com",
+"url":"https://jaydudson.github.io",
 "sameAs":["https://linkedin.com/in/jaydudson","https://x.com/Jaydudson_","https://www.linkedin.com/company/ai4b","https://x.com/getai4b"],
 "knowsAbout":[
 "Artificial Intelligence",
@@ -463,8 +487,8 @@ transform:translateY(0);
 
 <!-- Mobile hamburger -->
 <button class="sm:hidden text-gray-400 hover:text-white transition p-2 -mr-2" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false">
-<i data-lucide="menu" id="hamburger-icon"></i>
-<i data-lucide="x" id="close-icon" style="display:none"></i>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="hamburger-icon"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="close-icon" style="display:none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
 </button>
 
 </div>
@@ -482,11 +506,11 @@ transform:translateY(0);
 </div>
 </div>
 
-<div class="w-full max-w-5xl mx-auto px-4 md:px-8 lg:px-16 pt-20 md:pt-32 relative">
+<div class="w-full max-w-5xl mx-auto px-4 md:px-8 lg:px-16 pt-20 md:pt-24 relative">
 
 <!-- HERO -->
 
-<section class="relative py-8 md:py-32 grid md:grid-cols-2 items-start gap-8 md:gap-16">
+<section class="relative py-8 md:py-16 grid md:grid-cols-[minmax(0,1fr)_auto] items-center gap-8 md:gap-16">
 
 <div>
 
@@ -498,7 +522,7 @@ Jay Dudson
 Founder of AI4B. Pragmatic problem solver, commercially sharp, building ready-made agentic AI teams on Grok Bot. AI-fluent in a world that's still catching up.
 </p>
 
-<div class="flex flex-wrap gap-3 mt-6 md:mt-10 relative z-10 hero-enter">
+<div class="hero-btns flex flex-wrap gap-4 mt-6 md:mt-10 relative z-10 hero-enter">
 
 <a href="https://www.linkedin.com/in/jaydudson/" target="_blank" rel="noopener noreferrer" class="contact-btn icon-btn" aria-label="Jay Dudson on LinkedIn" title="Jay Dudson on LinkedIn">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
@@ -508,24 +532,22 @@ Founder of AI4B. Pragmatic problem solver, commercially sharp, building ready-ma
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
 </a>
 
-<a href="mailto:jddbtc@gmail.com?subject=Jay%20Dudson" class="contact-btn">
-<i data-lucide="mail"></i>
-Email
+<a href="mailto:jddbtc@gmail.com?subject=Jay%20Dudson" class="contact-btn primary icon-btn" aria-label="Email Jay Dudson" title="Email Jay Dudson">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
 </a>
 
-<a href="tel:0420448668" class="contact-btn">
-<i data-lucide="phone"></i>
-0420 448 668
+<a href="tel:0420448668" class="contact-btn icon-btn" aria-label="Call Jay Dudson" title="Call Jay Dudson">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
 </a>
 
 </div>
 
 </div>
 
-<div class="flex justify-center md:justify-end pt-2">
+<div class="flex justify-center md:justify-end pt-2 order-first md:order-none">
 
 <div class="profile-wrapper">
-<img src="profile.jpg" alt="Jay Dudson" id="portrait" class="profile-img">
+<img src="profile.jpg" alt="Jay Dudson" id="portrait" class="profile-img" width="360" height="360" fetchpriority="high">
 </div>
 
 </div>
@@ -538,7 +560,7 @@ Email
 
 <!-- STATEMENT -->
 
-<section class="py-12 md:py-24 border-t border-slate-900 reveal">
+<section class="py-12 md:py-20 border-t border-slate-900 reveal">
 
 <p class="text-3xl md:text-4xl font-light text-white leading-relaxed">
 I work hard to make complex look simple.
@@ -553,9 +575,9 @@ Senior experience across complex, high-stakes environments. Resourceful, lateral
 
 <!-- AI4B -->
 
-<section id="ai4b" class="py-12 md:py-24 border-t border-slate-900 reveal">
+<section id="ai4b" class="py-12 md:py-20 border-t border-slate-900 reveal">
 
-<h2 class="text-sm uppercase tracking-widest text-gray-500 mb-12">
+<h2 class="text-sm uppercase tracking-widest text-zinc-400 mb-12">
 AI4B
 </h2>
 
@@ -569,21 +591,21 @@ AI4B (AI4B Pty Ltd, Australian owned and operated) packages teams of Grok Bot ag
 
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 mt-10">
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Built on Grok Bot</h3>
 <p class="text-gray-400 text-sm">
 Teams of bots that live on their own computer and do real work: standing instructions, guardrails, approvals before anything is sent, and protection against hidden instructions in emails, files and web pages.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Tested, not improvised</h3>
 <p class="text-gray-400 text-sm">
 Versioned templates, automated checkers and end-to-end install tests scored the same way every run, with each Grok Bot behaviour we find recorded and dated.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">A researched tool directory</h3>
 <p class="text-gray-400 text-sm">
 Hundreds of tools, apps, websites, extensions, AI connectors and APIs, with prices, focused on free tools and freemium plans, built into every team.
@@ -594,8 +616,8 @@ Hundreds of tools, apps, websites, extensions, AI connectors and APIs, with pric
 
 <div class="flex flex-wrap gap-3 mt-8">
 
-<a href="https://ai4b.com.au" target="_blank" rel="noopener noreferrer" class="contact-btn">
-<i data-lucide="globe"></i>
+<a href="https://ai4b.com.au" target="_blank" rel="noopener noreferrer" class="contact-btn primary">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
 ai4b.com.au
 </a>
 
@@ -613,7 +635,7 @@ ai4b.com.au
 
 </div>
 
-<p class="mt-6 text-gray-600 text-xs max-w-2xl">
+<p class="mt-6 text-gray-400 text-xs max-w-2xl">
 AI4B is an independent business. Grok and Grok Bot are products of xAI; AI4B is not affiliated with or endorsed by xAI.
 </p>
 
@@ -622,113 +644,113 @@ AI4B is an independent business. Grok and Grok Bot are products of xAI; AI4B is 
 
 <!-- SKILLS -->
 
-<section id="skills" class="py-12 md:py-24 border-t border-slate-900 reveal">
+<section id="skills" class="py-12 md:py-20 border-t border-slate-900 reveal">
 
-<h2 class="text-sm uppercase tracking-widest text-gray-500 mb-12">
+<h2 class="text-sm uppercase tracking-widest text-zinc-400 mb-12">
 Skills
 </h2>
 
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6" id="skills-grid">
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">LLM Systems</h3>
 <p class="text-gray-400 text-sm">
 Prompt engineering, reasoning chains, structured outputs, and multi-step AI workflow design.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Agentic AI</h3>
 <p class="text-gray-400 text-sm">
 Building autonomous AI agents, tool-use pipelines, and multi-agent orchestration systems across Grok Bot and the Claude ecosystem.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Grok Bot Teams</h3>
 <p class="text-gray-400 text-sm">
 Designing and deploying teams of Grok Bot agents for real businesses: install flows, routines, approvals-aware design and handoffs between bots.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Template Engineering & Testing</h3>
 <p class="text-gray-400 text-sm">
 Versioned agent templates and shared skills, automated checkers, and scored end-to-end install tests that make results repeatable.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Tool Intelligence</h3>
 <p class="text-gray-400 text-sm">
 Researching, verifying and pricing hundreds of tools, apps and connectors so an agent can recommend the right one for the job.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">AI Automation</h3>
 <p class="text-gray-400 text-sm">
 End-to-end automation pipelines, system integrations, and AI-driven workflow orchestration.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">AI Architecture</h3>
 <p class="text-gray-400 text-sm">
 Designing scalable AI systems, reasoning frameworks, and production-ready deployment patterns.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Data Intelligence</h3>
 <p class="text-gray-400 text-sm">
 Translating raw and heterogeneous data into clear, actionable insights using AI-assisted analytical tooling.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Platform Integration</h3>
 <p class="text-gray-400 text-sm">
 Enterprise GRC platforms, regulatory content integrations, and API-driven workflow connections across complex systems.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Risk & Compliance</h3>
 <p class="text-gray-400 text-sm">
 GRC technology, regulatory frameworks, and risk platform implementation across highly regulated industries.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Process Optimisation</h3>
 <p class="text-gray-400 text-sm">
 Eliminating inefficiency through first-principles thinking and AI-augmented process redesign.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Digital Transformation</h3>
 <p class="text-gray-400 text-sm">
 Leading technology change across complex, multi-stakeholder enterprise environments.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Stakeholder Management</h3>
 <p class="text-gray-400 text-sm">
 Translating complex technical concepts for C-suite, executive, business, and regulatory audiences.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Commercial Acumen</h3>
 <p class="text-gray-400 text-sm">
 Connecting technology capability to business value, commercial outcomes, and strategic partnerships.
 </p>
 </div>
 
-<div class="bento border border-slate-900 p-4 md:p-8">
+<div class="bento border border-zinc-800 p-4 md:p-8">
 <h3 class="text-white text-lg mb-3">Strategic Problem Solving</h3>
 <p class="text-gray-400 text-sm">
 Lateral, resourceful thinking applied to ambiguous, high-stakes business and technology challenges.
@@ -742,9 +764,9 @@ Lateral, resourceful thinking applied to ambiguous, high-stakes business and tec
 
 <!-- EXPERIENCE -->
 
-<section id="experience" class="py-12 md:py-24 border-t border-slate-900 reveal">
+<section id="experience" class="py-12 md:py-20 border-t border-slate-900 reveal">
 
-<h2 class="text-sm uppercase tracking-widest text-gray-500 mb-12">
+<h2 class="text-sm uppercase tracking-widest text-zinc-400 mb-12">
 Experience
 </h2>
 
@@ -753,7 +775,7 @@ Experience
 <div class="exp-entry">
 <span class="exp-num">01</span>
 <h3 class="text-white">Founder, AI4B Pty Ltd</h3>
-<p class="text-gray-500 text-sm mt-1">Australia &nbsp;|&nbsp; 2026 - present</p>
+<p class="text-zinc-400 text-sm mt-1">Australia &nbsp;|&nbsp; 2026 - present</p>
 <p class="text-gray-400 text-sm mt-3">
 Founded AI4B to give Australian small businesses ready-made teams of AI agents on Grok Bot. Designed the whole pipeline end to end: written job definitions, versioned templates and shared skills, automated checkers and scored install tests, plus a researched directory of hundreds of tools, apps and connectors that every team carries. Built a quick install that sets up a whole team from a single paste. Now developing agent-harness-agnostic teams, so the same team can run on any agent platform, and a universal decisioning engine that decides what happens when an agent finishes its work and who acts next, for truly agentic behaviour. In final testing ahead of launch.
 </p>
@@ -762,7 +784,7 @@ Founded AI4B to give Australian small businesses ready-made teams of AI agents o
 <div class="exp-entry">
 <span class="exp-num">02</span>
 <h3 class="text-white">Director, Jadestream Investments</h3>
-<p class="text-gray-500 text-sm mt-1">Self-employed &nbsp;|&nbsp; Oct 2025 - present</p>
+<p class="text-zinc-400 text-sm mt-1">Self-employed &nbsp;|&nbsp; Oct 2025 - present</p>
 <p class="text-gray-400 text-sm mt-3">
 Built and directed Jadestream Investments, a private family investment vehicle focused on macro trends. Self-directed from the ground up, using agentic AI and the latest AI tooling to research, analyse and stay at the forefront of developments in artificial intelligence.
 </p>
@@ -771,7 +793,7 @@ Built and directed Jadestream Investments, a private family investment vehicle f
 <div class="exp-entry">
 <span class="exp-num">03</span>
 <h3 class="text-white">AI Systems & Automation Development</h3>
-<p class="text-gray-500 text-sm mt-1">Independent Projects &nbsp;|&nbsp; 2025 - present</p>
+<p class="text-zinc-400 text-sm mt-1">Independent Projects &nbsp;|&nbsp; 2025 - present</p>
 <p class="text-gray-400 text-sm mt-3">
 Designing and building practical AI tools, autonomous agent systems, and automation pipelines focused on measurable real-world productivity gains. Daily applied use across the Claude ecosystem and Grok Bot - agentic workflows, tool use, MCP integrations, and multi-agent orchestration. Self-directed practitioner operating at the leading edge.
 </p>
@@ -780,7 +802,7 @@ Designing and building practical AI tools, autonomous agent systems, and automat
 <div class="exp-entry">
 <span class="exp-num">04</span>
 <h3 class="text-white">Solution Design & Architecture</h3>
-<p class="text-gray-500 text-sm mt-1">Enterprise & Regulated Sectors</p>
+<p class="text-zinc-400 text-sm mt-1">Enterprise & Regulated Sectors</p>
 <p class="text-gray-400 text-sm mt-3">
 End-to-end solution design across complex GRC and data environments - from business requirements through to technical specifications and delivery. Applied First Principles and human-centred design to produce pragmatic, commercially viable solutions. Deep experience bridging business intent and technical execution at enterprise scale.
 </p>
@@ -789,7 +811,7 @@ End-to-end solution design across complex GRC and data environments - from busin
 <div class="exp-entry">
 <span class="exp-num">05</span>
 <h3 class="text-white">GRC Risk Technology & Regulatory Compliance</h3>
-<p class="text-gray-500 text-sm mt-1">Financial Services & Insurance</p>
+<p class="text-zinc-400 text-sm mt-1">Financial Services & Insurance</p>
 <p class="text-gray-400 text-sm mt-3">
 Deep SME across GRC platform implementation - IBM OpenPages, RSA Archer, ReadiNow - spanning design, build, deployment, and BAU. Broad regulatory compliance experience including APRA obligations, Enforceable Undertakings, and Breach Reporting Law Reform. Recognised for translating complex risk frameworks into practical, user-focused system designs.
 </p>
@@ -798,7 +820,7 @@ Deep SME across GRC platform implementation - IBM OpenPages, RSA Archer, ReadiNo
 <div class="exp-entry">
 <span class="exp-num">06</span>
 <h3 class="text-white">Data Intelligence & Governance</h3>
-<p class="text-gray-500 text-sm mt-1">Enterprise Data Environments</p>
+<p class="text-zinc-400 text-sm mt-1">Enterprise Data Environments</p>
 <p class="text-gray-400 text-sm mt-3">
 Designed and delivered real-time dynamic data assets, foundational data platforms, and downstream consumption frameworks at enterprise scale. Strong data governance practice covering lineage, semantics, stewardship, and quality management. Hands-on SQL and PL/SQL interrogation paired with Power BI, Cognos, and Tableau for insight delivery. Blended heterogeneous data sources to surface previously invisible risk signals.
 </p>
@@ -807,7 +829,7 @@ Designed and delivered real-time dynamic data assets, foundational data platform
 <div class="exp-entry">
 <span class="exp-num">07</span>
 <h3 class="text-white">Risk Reporting & Behavioural Analytics</h3>
-<p class="text-gray-500 text-sm mt-1">Group Risk Functions</p>
+<p class="text-zinc-400 text-sm mt-1">Group Risk Functions</p>
 <p class="text-gray-400 text-sm mt-3">
 Built executive-level dashboards and insight tools combining risk, operational, and HR data to reveal deeper signals. Developed behavioural analytics to understand how risk users engaged with platforms - driving UX improvements and licensing optimisation. Delivered longitudinal and cohort analysis frameworks for Group Risk leadership.
 </p>
@@ -816,7 +838,7 @@ Built executive-level dashboards and insight tools combining risk, operational, 
 <div class="exp-entry">
 <span class="exp-num">08</span>
 <h3 class="text-white">Stakeholder Management & Strategic Delivery</h3>
-<p class="text-gray-500 text-sm mt-1">C-Suite, Board & Cross-Functional Teams</p>
+<p class="text-zinc-400 text-sm mt-1">C-Suite, Board & Cross-Functional Teams</p>
 <p class="text-gray-400 text-sm mt-3">
 Senior stakeholder engagement across C-suite, CRO, board, and cross-functional teams in complex, multi-jurisdictional environments. Managed vendor selection, RFP processes, and accountability frameworks. Proven track record translating technical complexity into clear business narratives and driving adoption across diverse organisational audiences.
 </p>
@@ -829,9 +851,9 @@ Senior stakeholder engagement across C-suite, CRO, board, and cross-functional t
 
 <!-- TESTIMONIALS -->
 
-<section id="testimonials" class="py-12 md:py-24 border-t border-slate-900 reveal">
+<section id="testimonials" class="py-12 md:py-20 border-t border-slate-900 reveal">
 
-<h2 class="text-sm uppercase tracking-widest text-gray-500 mb-12">
+<h2 class="text-sm uppercase tracking-widest text-zinc-400 mb-12">
 Testimonials
 </h2>
 
@@ -843,8 +865,8 @@ Testimonials
 </blockquote>
 <div class="mt-6 pt-5 border-t border-slate-800">
 <p class="text-white text-sm font-medium">Christopher Hughes</p>
-<p class="text-gray-500 text-xs mt-1">Program Manager, iCare Workers Compensation Transformation</p>
-<p class="text-gray-600 text-xs mt-1">October 2021 - managed Jay directly</p>
+<p class="text-zinc-400 text-xs mt-1">Program Manager, iCare Workers Compensation Transformation</p>
+<p class="text-gray-400 text-xs mt-1">October 2021 - managed Jay directly</p>
 </div>
 </div>
 
@@ -854,8 +876,8 @@ Testimonials
 </blockquote>
 <div class="mt-6 pt-5 border-t border-slate-800">
 <p class="text-white text-sm font-medium">Tina Gosain</p>
-<p class="text-gray-500 text-xs mt-1">Sr Solutions Engineer, Smartsheet</p>
-<p class="text-gray-600 text-xs mt-1">October 2019 - worked on the same team</p>
+<p class="text-zinc-400 text-xs mt-1">Sr Solutions Engineer, Smartsheet</p>
+<p class="text-gray-400 text-xs mt-1">October 2019 - worked on the same team</p>
 </div>
 </div>
 
@@ -864,7 +886,7 @@ Testimonials
 </section>
 
 
-<footer class="py-12 md:py-24 border-t border-slate-900 text-sm text-gray-600 reveal">
+<footer class="py-12 md:py-20 border-t border-slate-900 text-sm text-gray-400 reveal">
 
 <p>&copy; 2026 Jay Dudson</p>
 <p class="mt-2">Founder of AI4B Pty Ltd, ABN 55 704 211 129, Australia</p>
@@ -878,7 +900,8 @@ Testimonials
 
 /* ---------- Icons ---------- */
 
-lucide.createIcons()
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
 
 /* ---------- Mobile menu ---------- */
 
@@ -1005,7 +1028,7 @@ glow2.style.transform = `translate(${-x}px,${-y}px)`
 
 const portrait = document.getElementById("portrait")
 
-portrait.addEventListener("mousemove", e => {
+if(!reduceMotion) portrait.addEventListener("mousemove", e => {
 const rect = portrait.getBoundingClientRect()
 const x = e.clientX - rect.left
 const y = e.clientY - rect.top
@@ -1014,7 +1037,7 @@ const rotateX = (y / rect.height - .5) * -20
 portrait.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`
 })
 
-portrait.addEventListener("mouseleave", () => {
+if(!reduceMotion) portrait.addEventListener("mouseleave", () => {
 portrait.style.transform = "rotateX(0) rotateY(0) scale(1)"
 })
 
